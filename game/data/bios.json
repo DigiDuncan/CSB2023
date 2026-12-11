@@ -834,7 +834,7 @@
         "full_name": "???",
         "pronouns": "(she/her)",
         "sprites": {
-            "Default": "images/characters/iris.png"
+            "Default": "images/characters/iris/iris.png"
         },
         "quote": "Oh, hello!",
         "bio": "The bio didn't load correctly. Ask Digi to fix the game."
